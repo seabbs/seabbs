@@ -1,8 +1,8 @@
 ### Hi there 👋
 
-##### I'm an infectious disease researcher working to improve the practice of infectious disease modelling, from the low-level methods we use to how we develop and evaluate models and connect them to real-world impact.
+##### I'm an infectious disease researcher working to improve the practice of infectious disease modelling, from the methods we use to how we develop and evaluate models and connect them to real-world impact.
 
-I aim to always work in the open, collaboratively and kindly.
+##### I aim to always work in the open, collaboratively and kindly.
 
 <a href="https://samabbott.co.uk">
   <picture>
