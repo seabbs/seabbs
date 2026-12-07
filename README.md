@@ -5,7 +5,12 @@
 A major focus of my research is real-time analysis during outbreaks.
 I aim to always work in the open, collaboratively and kindly.
 
-<a href="https://samabbott.co.uk"><img src="https://samabbott.co.uk/images/outbreak.gif" alt="A simulated outbreak as data come in, with sampled nowcast and forecast trajectories for reported cases, the infections and reproduction number they imply, and a map of introductions" width="600"></a>
+<a href="https://samabbott.co.uk">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://samabbott.co.uk/images/outbreak-dark.gif">
+    <img src="https://samabbott.co.uk/images/outbreak.gif" alt="A simulated outbreak as data come in, with sampled nowcast and forecast trajectories for reported cases, the infections and reproduction number they imply, and a map of introductions" width="600">
+  </picture>
+</a>
 
 - 🏠 [samabbott.co.uk](https://samabbott.co.uk)
 - 🔬 [Research](https://samabbott.co.uk/research.html): what I work on, current projects and papers
