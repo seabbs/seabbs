@@ -1,6 +1,9 @@
 ### Hi there 👋
 
-##### I'm an infectious disease researcher working to improve the practice of infectious disease modelling, from the low-level methods we use to how we develop and evaluate models and connect them to real-world impact. A major focus of my research is real-time analysis during outbreaks.
+##### I'm an infectious disease researcher working to improve the practice of infectious disease modelling, from the low-level methods we use to how we develop and evaluate models and connect them to real-world impact.
+
+A major focus of my research is real-time analysis during outbreaks.
+I aim to always work in the open, collaboratively and kindly.
 
 <a href="https://samabbott.co.uk"><img src="https://samabbott.co.uk/images/outbreak.gif" alt="A simulated outbreak as data come in, with sampled nowcast and forecast trajectories for reported cases, the infections and reproduction number they imply, and a map of introductions" width="600"></a>
 
